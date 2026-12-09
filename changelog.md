@@ -1,19 +1,23 @@
 # Changelog calls.json
 
-**Last updated:** 2026-12-08 13:19:39.94
+**Last updated:** 2026-12-09 14:50:39.41
 
 ## Summary
 
 | | Count |
 |---|---|
-| Total calls (new) | 448 |
+| Total calls (new) | 447 |
 | Total calls (previous) | 448 |
 | **New calls added** | **0** |
-| Calls removed (expired/closed) | 0 |
+| Calls removed (expired/closed) | 1 |
 
 ## Calls added
 
 No new calls compared to the previous snapshot.
+
+## Calls removed (1)
+
+- **International collaboration EU and Japan on semiconductors** — Digital Europe Programme · Deadline: 2026-12-08
 
 ## Distribution by thematic area (new dataset)
 
@@ -21,7 +25,7 @@ No new calls compared to the previous snapshot.
 |---|---|
 | Culture, Creativity & Inclusion | 122 |
 | Climate, Energy & Mobility | 98 |
-| Digital, Industry & Space | 60 |
+| Digital, Industry & Space | 59 |
 | Food, Bioeconomy & Environment | 52 |
 | Health & Life Sciences | 50 |
 | Security & Resilience | 26 |
