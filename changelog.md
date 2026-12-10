@@ -1,13 +1,13 @@
 # Changelog calls.json
 
-**Last updated:** 2026-12-09 14:50:39.41
+**Last updated:** 2026-12-10 16:55:27.04
 
 ## Summary
 
 | | Count |
 |---|---|
-| Total calls (new) | 447 |
-| Total calls (previous) | 448 |
+| Total calls (new) | 446 |
+| Total calls (previous) | 447 |
 | **New calls added** | **0** |
 | Calls removed (expired/closed) | 1 |
 
@@ -17,7 +17,7 @@ No new calls compared to the previous snapshot.
 
 ## Calls removed (1)
 
-- **International collaboration EU and Japan on semiconductors** — Digital Europe Programme · Deadline: 2026-12-08
+- **Support to EFSA in the risk assessment of alternative methods for the use and disposal of animal by-products and derived products** — EUBA · Deadline: 2026-12-10
 
 ## Distribution by thematic area (new dataset)
 
@@ -33,4 +33,4 @@ No new calls compared to the previous snapshot.
 | SME, Entrepreneurship & Market Uptake | 8 |
 | Internships, fellowships & scholarships | 8 |
 | Defence | 8 |
-| External Action & International Cooperation | 5 |
+| External Action & International Cooperation | 4 |
