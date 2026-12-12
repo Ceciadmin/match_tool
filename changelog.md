@@ -1,27 +1,19 @@
 # Changelog calls.json
 
-**Last updated:** 2026-12-11 18:11:24.87
+**Last updated:** 2026-12-12 17:00:59.02
 
 ## Summary
 
 | | Count |
 |---|---|
 | Total calls (new) | 448 |
-| Total calls (previous) | 446 |
-| **New calls added** | **2** |
+| Total calls (previous) | 448 |
+| **New calls added** | **0** |
 | Calls removed (expired/closed) | 0 |
 
-## Calls added (2)
+## Calls added
 
-### Culture, Creativity & Inclusion (2)
-
-- **European Higher Education Area (EHEA)**
-  Erasmus+ · ERASMUS-LS ERASMUS Lump Sum Grants · Deadline: 2027-07-15
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-EHEA
-
-- **National Academic Recognition Information Centres (NARIC)**
-  Erasmus+ · ERASMUS-LS ERASMUS Lump Sum Grants · Deadline: 2027-07-15
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-NARIC-EHEA-TOPIC-NARIC
+No new calls compared to the previous snapshot.
 
 ## Distribution by thematic area (new dataset)
 
