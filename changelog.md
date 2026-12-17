@@ -1,51 +1,56 @@
 # Changelog calls.json
 
-**Last updated:** 2026-12-16 13:40:41.41
+**Last updated:** 2026-12-17 08:32:53.55
 
 ## Summary
 
 | | Count |
 |---|---|
-| Total calls (new) | 451 |
-| Total calls (previous) | 447 |
-| **New calls added** | **4** |
+| Total calls (new) | 457 |
+| Total calls (previous) | 451 |
+| **New calls added** | **6** |
 | Calls removed (expired/closed) | 0 |
 
-## Calls added (4)
+## Calls added (6)
 
-### Culture, Creativity & Inclusion (3)
+### Culture, Creativity & Inclusion (6)
 
-- **Capacity building for advisory and support services on evidence-based school improvement**
-  Erasmus+ · ERASMUS-LS ERASMUS Lump Sum Grants · Deadline: 2027-03-11
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-CB
+- **Networks of Towns**
+  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-03-17
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT
 
-- **Developing a European quality assurance framework for educational technology (EdTech)**
-  Erasmus+ · ERASMUS-LS ERASMUS Lump Sum Grants · Deadline: 2027-03-11
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T01-EdTech
+- **Promoting the rights of persons with disabilities.**
+  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DISA
 
-- **ERASMUS-EDU-2027-POL-EXP-T02-AI— Artificial Intelligence (AI) in education — Testing scalable deployments of AI for personalised learning and formative assessment in compulsory education**
-  Erasmus+ · ERASMUS-LS ERASMUS Lump Sum Grants · Deadline: 2027-03-11
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T02-AI
+- **Promoting diversity management and inclusion in public and private sector workplaces.**
+  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT
 
-### Security & Resilience (1)
+- **Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people.**
+  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-LGBTIQ
 
-- **UCPM response emergency actions**
-  UCPM · UCPM-ER UCPM Emergency Response Actions · Deadline: 2027-12-14
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/UCPM-2027-RESPONSE-IBA
+- **Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people.**
+  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RACI-DISC
+
+- **Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination.**
+  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RESTRICTED
 
 ## Distribution by thematic area (new dataset)
 
 | Thematic area | Calls |
 |---|---|
-| Culture, Creativity & Inclusion | 127 |
+| Culture, Creativity & Inclusion | 133 |
 | Climate, Energy & Mobility | 98 |
 | Digital, Industry & Space | 60 |
 | Food, Bioeconomy & Environment | 52 |
-| Health & Life Sciences | 49 |
+| Health & Life Sciences | 50 |
 | Security & Resilience | 25 |
 | Climate-neutral & Smart Cities | 11 |
 | SME, Entrepreneurship & Market Uptake | 8 |
 | Internships, fellowships & scholarships | 8 |
 | Defence | 8 |
 | External Action & International Cooperation | 4 |
-| (unclassified) | 1 |
