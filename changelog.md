@@ -1,43 +1,95 @@
 # Changelog calls.json
 
-**Last updated:** 2026-12-17 08:32:53.55
+**Last updated:** 2026-12-18 08:20:02.04
 
 ## Summary
 
 | | Count |
 |---|---|
-| Total calls (new) | 457 |
-| Total calls (previous) | 451 |
-| **New calls added** | **6** |
+| Total calls (new) | 476 |
+| Total calls (previous) | 457 |
+| **New calls added** | **19** |
 | Calls removed (expired/closed) | 0 |
 
-## Calls added (6)
+## Calls added (19)
 
-### Culture, Creativity & Inclusion (6)
+### Digital, Industry & Space (19)
 
-- **Networks of Towns**
-  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-03-17
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-CITIZENS-TOWN-NT
+- **Future Networks and Services Flagship**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-01
 
-- **Promoting the rights of persons with disabilities.**
-  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DISA
+- **Neuromorphic Communications**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-02
 
-- **Promoting diversity management and inclusion in public and private sector workplaces.**
-  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT
+- **Quantum Internet**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-03
 
-- **Fighting discrimination against LGBTIQ people, promoting LGBTIQ equality and increasing the protection and safety of LGBTIQ people.**
-  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-LGBTIQ
+- **Electromagnetic Continuum innovations**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-04
 
-- **Fighting racism, xenophobia and other forms of intolerance, including antigypsyism and anti-Black and anti-Asian racism, and promoting equality for racialised people.**
-  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RACI-DISC
+- **Wireless Communications**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-05
 
-- **Supporting public authorities in promoting equality and combating racism, xenophobia, antigypsyism, LGBTIQ-phobia and all other forms of intolerance and discrimination, including intersectional discrimination.**
-  CERV · CERV-LS CERV Lump Sum Grants · Deadline: 2027-05-20
-  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RESTRICTED
+- **Optical Connectivity for Massive AI**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-06
+
+- **Security and Resilience by Design for Sovereign Next-Generation Connected Digital Fabrics**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-07
+
+- **End-to-end AI-native Smart Networks and Services**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-08
+
+- **EU-Taiwan Cooperation on architectures and technologies for AI enhanced RAN**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-B-09
+
+- **Front End Module (FEM) for 6G – Phase 3**
+  Horizon Europe · IA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-01
+
+- **Quantum Enhanced Connectivity**
+  Horizon Europe · RIA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-C-02
+
+- **SNS Operational CSA**
+  Horizon Europe · CSA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-01
+
+- **ITU-R IMT-2030 European Evaluation**
+  Horizon Europe · CSA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-CSA-02
+
+- **Network-Native Media Services: Enabling Real-Time Immersive Communications in 6G**
+  Horizon Europe · IA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-01
+
+- **Smart Industry**
+  Horizon Europe · IA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-02
+
+- **Non-Terrestrial Networks (NTN)**
+  Horizon Europe · IA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-03
+
+- **Telco AI Platform. A sovereign and vendor-agnostic European telco edge platform**
+  Horizon Europe · IA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-04
+
+- **ISAC for public policies**
+  Horizon Europe · IA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-05
+
+- **Quantum Safe Security Project**
+  Horizon Europe · IA · Deadline: 2027-04-15
+  https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-JU-SNS-2027-STREAM-D-06
 
 ## Distribution by thematic area (new dataset)
 
@@ -45,7 +97,7 @@
 |---|---|
 | Culture, Creativity & Inclusion | 133 |
 | Climate, Energy & Mobility | 98 |
-| Digital, Industry & Space | 60 |
+| Digital, Industry & Space | 79 |
 | Food, Bioeconomy & Environment | 52 |
 | Health & Life Sciences | 50 |
 | Security & Resilience | 25 |
