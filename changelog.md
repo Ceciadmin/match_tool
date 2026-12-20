@@ -1,6 +1,6 @@
 # Changelog calls.json
 
-**Last updated:** 2026-12-19 07:57:03.85
+**Last updated:** 2026-12-20 08:07:13.88
 
 ## Summary
 
@@ -23,10 +23,11 @@ No new calls compared to the previous snapshot.
 | Climate, Energy & Mobility | 98 |
 | Digital, Industry & Space | 79 |
 | Food, Bioeconomy & Environment | 52 |
-| Health & Life Sciences | 50 |
+| Health & Life Sciences | 49 |
 | Security & Resilience | 25 |
 | Climate-neutral & Smart Cities | 11 |
 | SME, Entrepreneurship & Market Uptake | 8 |
 | Internships, fellowships & scholarships | 8 |
 | Defence | 8 |
 | External Action & International Cooperation | 4 |
+| Cross-cutting / Other | 1 |
