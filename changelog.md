@@ -1,26 +1,30 @@
 # Changelog calls.json
 
-**Last updated:** 2026-12-21 08:56:03.94
+**Last updated:** 2026-12-22 08:55:43.86
 
 ## Summary
 
 | | Count |
 |---|---|
-| Total calls (new) | 476 |
+| Total calls (new) | 475 |
 | Total calls (previous) | 476 |
 | **New calls added** | **0** |
-| Calls removed (expired/closed) | 0 |
+| Calls removed (expired/closed) | 1 |
 
 ## Calls added
 
 No new calls compared to the previous snapshot.
+
+## Calls removed (1)
+
+- **Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)** — Horizon Europe · Deadline: 2027-10-07
 
 ## Distribution by thematic area (new dataset)
 
 | Thematic area | Calls |
 |---|---|
 | Culture, Creativity & Inclusion | 133 |
-| Climate, Energy & Mobility | 98 |
+| Climate, Energy & Mobility | 97 |
 | Digital, Industry & Space | 79 |
 | Food, Bioeconomy & Environment | 52 |
 | Health & Life Sciences | 50 |
